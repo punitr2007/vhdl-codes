@@ -1,0 +1,15 @@
+v 4
+file . "ripple_counter_4bit_dataflow.vhd" "54ad12d9796c41da9a16642c21ea63a8b30e9671" "20261205115446.934":
+  entity ripple_counter_4bit_dataflow at 2( 42) + 0 on 21;
+  architecture dataflow of ripple_counter_4bit_dataflow at 13( 289) + 0 on 22;
+file . "ripple_counter_4bit.vhd" "f49a4d749f5f29eeb02dd8d8b91f22abe93f997e" "20261205115446.933":
+  entity ripple_counter_4bit at 2( 42) + 0 on 19;
+  architecture behavioral of ripple_counter_4bit at 13( 271) + 0 on 20;
+file . "ripple_counter_4bit_struct.vhd" "05dbbd2f7d15c03dc4f1ef56f3f2a58f7da1b4ff" "20261205115446.935":
+  entity rc_tff_falling at 2( 98) + 0 on 23;
+  architecture behavioral of rc_tff_falling at 14( 329) + 0 on 24;
+  entity ripple_counter_4bit_struct at 30( 696) + 0 on 25;
+  architecture structural of ripple_counter_4bit_struct at 41( 939) + 0 on 26;
+file . "ripple_counter_4bit_tb.vhd" "9bf6159e9bdd55a97397283d0a184b31c03e76c4" "20261205115446.937":
+  entity ripple_counter_4bit_tb at 1( 0) + 0 on 27;
+  architecture behavioral of ripple_counter_4bit_tb at 8( 132) + 0 on 28;

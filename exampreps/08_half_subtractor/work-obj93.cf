@@ -1,0 +1,19 @@
+v 4
+file . "half_subtractor_tb.vhd" "3c29ec031e11c22676f6f8301e0f66dd66f272be" "20261205071515.310":
+  entity half_subtractor_tb at 1( 0) + 0 on 23;
+  architecture behavioral of half_subtractor_tb at 7( 98) + 0 on 24;
+file . "half_subtractor_struct.vhd" "bc8b8fbd811dbf14fe3fa247778496f05681104a" "20261205071515.309":
+  entity hs_xor2 at 1( 0) + 0 on 15;
+  architecture dataflow of hs_xor2 at 8( 127) + 0 on 16;
+  entity hs_inv at 13( 202) + 0 on 17;
+  architecture dataflow of hs_inv at 20( 324) + 0 on 18;
+  entity hs_and2 at 25( 396) + 0 on 19;
+  architecture dataflow of hs_and2 at 32( 523) + 0 on 20;
+  entity half_subtractor_struct at 37( 598) + 0 on 21;
+  architecture structural of half_subtractor_struct at 49( 841) + 0 on 22;
+file . "half_subtractor_behav.vhd" "9c3192f55963e03c6eeeb4db9a2845355647e94a" "20261205071515.309":
+  entity half_subtractor_behav at 1( 0) + 0 on 13;
+  architecture behavioral of half_subtractor_behav at 13( 241) + 0 on 14;
+file . "half_subtractor.vhd" "ce6fe470403652e13a751e5d6facff834c49183e" "20261205071515.309":
+  entity half_subtractor at 1( 0) + 0 on 11;
+  architecture dataflow of half_subtractor at 13( 229) + 0 on 12;

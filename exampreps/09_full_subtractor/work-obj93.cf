@@ -1,0 +1,17 @@
+v 4
+file . "full_subtractor_tb.vhd" "fab7fc17c8c2ed7197013a43036ba74a1d4696c4" "20261205071515.411":
+  entity full_subtractor_tb at 1( 0) + 0 on 21;
+  architecture behavioral of full_subtractor_tb at 8( 124) + 0 on 22;
+file . "full_subtractor_struct.vhd" "07e385ff7bab05721f11516d71924935977a7d54" "20261205071515.410":
+  entity fs_half_subtractor at 1( 0) + 0 on 15;
+  architecture dataflow of fs_half_subtractor at 13( 235) + 0 on 16;
+  entity fs_or2 at 19( 351) + 0 on 17;
+  architecture dataflow of fs_or2 at 26( 476) + 0 on 18;
+  entity full_subtractor_struct at 31( 549) + 0 on 19;
+  architecture structural of full_subtractor_struct at 44( 822) + 0 on 20;
+file . "full_subtractor_behav.vhd" "e412b687b39c4af2244a7e8c09e7ff70c31e964b" "20261205071515.410":
+  entity full_subtractor_behav at 1( 0) + 0 on 13;
+  architecture behavioral of full_subtractor_behav at 15( 297) + 0 on 14;
+file . "full_subtractor.vhd" "b987896a53ffe29af4ba43f077e3a89d4045d104" "20261205071515.409":
+  entity full_subtractor at 1( 0) + 0 on 11;
+  architecture dataflow of full_subtractor at 14( 259) + 0 on 12;

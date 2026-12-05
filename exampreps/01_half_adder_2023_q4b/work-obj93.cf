@@ -1,0 +1,17 @@
+v 4
+file . "half_adder_dataflow.vhd" "dfa82fd1fb2812c5f4f03674df79c0383c035bdb" "20261205115443.052":
+  entity half_adder_dataflow at 2( 53) + 0 on 35;
+  architecture dataflow of half_adder_dataflow at 14( 278) + 0 on 36;
+file . "half_adder_behav.vhd" "d58fe7dc2e528b635c54eb932d81748a81a8a190" "20261205115443.052":
+  entity half_adder_behav at 2( 55) + 0 on 33;
+  architecture behavioral of half_adder_behav at 14( 274) + 0 on 34;
+file . "half_adder_struct.vhd" "a43839c291138cb2dba6496ca31937e91e1d2098" "20261205115443.053":
+  entity xor2_gate at 2( 55) + 0 on 37;
+  architecture dataflow of xor2_gate at 13( 233) + 0 on 38;
+  entity and2_gate at 18( 310) + 0 on 39;
+  architecture dataflow of and2_gate at 29( 488) + 0 on 40;
+  entity half_adder_struct at 34( 565) + 0 on 41;
+  architecture structural of half_adder_struct at 46( 786) + 0 on 42;
+file . "half_adder_tb.vhd" "50209580d66bae4c5d5e9ec68aa346bf7ab5ad07" "20261205115443.054":
+  entity half_adder_tb at 1( 0) + 0 on 43;
+  architecture behavioral of half_adder_tb at 7( 88) + 0 on 44;

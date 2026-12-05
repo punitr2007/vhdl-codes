@@ -1,0 +1,17 @@
+v 4
+file . "full_adder_dataflow.vhd" "1a62f569d6213a947d7e65e9db97bad2fc9f32fc" "20261205115503.424":
+  entity full_adder_dataflow at 2( 38) + 0 on 23;
+  architecture dataflow of full_adder_dataflow at 15( 305) + 0 on 24;
+file . "full_adder_behav.vhd" "53b149a385397e7cebc3976d8fff0c00b633b540" "20261205115503.424":
+  entity full_adder_behav at 2( 40) + 0 on 21;
+  architecture behavioral of full_adder_behav at 15( 301) + 0 on 22;
+file . "full_adder_struct.vhd" "1492f8b2a3e517274f39f33c1e0872eb61f9d4a3" "20261205115503.426":
+  entity ha_comp at 2( 68) + 0 on 25;
+  architecture dataflow of ha_comp at 14( 269) + 0 on 26;
+  entity or2_comp at 20( 362) + 0 on 27;
+  architecture dataflow of or2_comp at 31( 538) + 0 on 28;
+  entity full_adder_struct at 36( 613) + 0 on 29;
+  architecture structural of full_adder_struct at 49( 876) + 0 on 30;
+file . "full_adder_struct_tb.vhd" "d59e3000a6b1c51934829ab2b12399557370cd0f" "20261205115503.428":
+  entity full_adder_struct_tb at 1( 0) + 0 on 31;
+  architecture behavioral of full_adder_struct_tb at 8( 128) + 0 on 32;

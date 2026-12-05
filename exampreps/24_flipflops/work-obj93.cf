@@ -1,0 +1,47 @@
+v 4
+file . "t_flipflop_dataflow.vhd" "58b06e2f60409b76b3cc2398f9a6e287b300bcf3" "20261205115539.036":
+  entity t_flipflop_dataflow at 1( 0) + 0 on 69;
+  architecture dataflow of t_flipflop_dataflow at 14( 272) + 0 on 70;
+file . "sr_flipflop_dataflow.vhd" "7af0b2d44b8a5a458bd2c70e739ad916f251ab1d" "20261205115539.031":
+  entity sr_flipflop_dataflow at 1( 0) + 0 on 55;
+  architecture dataflow of sr_flipflop_dataflow at 15( 305) + 0 on 56;
+file . "d_flipflop_dataflow.vhd" "23fef9279ceffad6086c97ce6343b234fd07ecba" "20261205115539.026":
+  entity d_flipflop_dataflow at 1( 0) + 0 on 43;
+  architecture dataflow of d_flipflop_dataflow at 14( 272) + 0 on 44;
+file . "d_flipflop.vhd" "cf0669b0667a95fc40a790cfdd11f9a4847e528b" "20261205115539.025":
+  entity d_flipflop at 1( 0) + 0 on 41;
+  architecture behavioral of d_flipflop at 14( 254) + 0 on 42;
+file . "d_flipflop_struct.vhd" "0a5d2d2699e8dbd1eb300edb4440d0f8142934f2" "20261205115539.027":
+  entity dff_not1 at 2( 78) + 0 on 45;
+  architecture dataflow of dff_not1 at 12( 227) + 0 on 46;
+  entity dff_dlatch_rst at 17( 301) + 0 on 47;
+  architecture behavioral of dff_dlatch_rst at 30( 563) + 0 on 48;
+  entity d_flipflop_struct at 45( 891) + 0 on 49;
+  architecture structural of d_flipflop_struct at 58( 1159) + 0 on 50;
+file . "flipflops_tb.vhd" "34a6bc643da0c719a4d75a8c34bf954c47263b67" "20261205115539.029":
+  entity flipflops_tb at 1( 0) + 0 on 51;
+  architecture behavioral of flipflops_tb at 7( 86) + 0 on 52;
+file . "sr_flipflop.vhd" "1f605834c3d06cb2171607ad2485af48df077fd4" "20261205115539.030":
+  entity sr_flipflop at 1( 0) + 0 on 53;
+  architecture behavioral of sr_flipflop at 15( 287) + 0 on 54;
+file . "sr_flipflop_struct.vhd" "ef66e5189f752ad5d1e8c4a61c3d09fc72746e00" "20261205115539.034":
+  entity srf_not1 at 2( 64) + 0 on 57;
+  architecture dataflow of srf_not1 at 9( 190) + 0 on 58;
+  entity srf_and2 at 14( 264) + 0 on 59;
+  architecture dataflow of srf_and2 at 21( 393) + 0 on 60;
+  entity srf_or2 at 26( 469) + 0 on 61;
+  architecture dataflow of srf_or2 at 33( 596) + 0 on 62;
+  entity srf_dff at 38( 670) + 0 on 63;
+  architecture behavioral of srf_dff at 51( 918) + 0 on 64;
+  entity sr_flipflop_struct at 66( 1243) + 0 on 65;
+  architecture structural of sr_flipflop_struct at 80( 1544) + 0 on 66;
+file . "t_flipflop.vhd" "56f63fa46d5084ae2e2690752d347028b966aee2" "20261205115539.035":
+  entity t_flipflop at 1( 0) + 0 on 67;
+  architecture behavioral of t_flipflop at 14( 254) + 0 on 68;
+file . "t_flipflop_struct.vhd" "8b75135e9b33343218b9bf452fb1f7c857d1202d" "20261205115539.038":
+  entity tf_xor2 at 2( 66) + 0 on 71;
+  architecture dataflow of tf_xor2 at 9( 193) + 0 on 72;
+  entity tf_dff at 14( 268) + 0 on 73;
+  architecture behavioral of tf_dff at 27( 514) + 0 on 74;
+  entity t_flipflop_struct at 42( 838) + 0 on 75;
+  architecture structural of t_flipflop_struct at 55( 1106) + 0 on 76;

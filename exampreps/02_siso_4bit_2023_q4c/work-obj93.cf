@@ -1,0 +1,15 @@
+v 4
+file . "siso_4bit_dataflow.vhd" "dff1ac0ea619a7d5aad48b9151910202303ab121" "20261205115443.240":
+  entity siso_4bit_dataflow at 2( 68) + 0 on 21;
+  architecture dataflow of siso_4bit_dataflow at 14( 307) + 0 on 22;
+file . "siso_4bit.vhd" "20447681d9dae085d8bcf9a9ba367760c4e54fa7" "20261205115443.239":
+  entity siso_4bit at 2( 48) + 0 on 19;
+  architecture behavioral of siso_4bit at 14( 269) + 0 on 20;
+file . "siso_4bit_struct.vhd" "567687b2c58f2f2a637507051189fa4abc38581d" "20261205115443.241":
+  entity siso_dff at 2( 70) + 0 on 23;
+  architecture behavioral of siso_dff at 14( 289) + 0 on 24;
+  entity siso_4bit_struct at 28( 587) + 0 on 25;
+  architecture structural of siso_4bit_struct at 40( 822) + 0 on 26;
+file . "siso_4bit_tb.vhd" "4b8b6e0e10d595b9050c53a1dbdbf28a3420c261" "20261205115443.241":
+  entity siso_4bit_tb at 1( 0) + 0 on 27;
+  architecture behavioral of siso_4bit_tb at 7( 86) + 0 on 28;

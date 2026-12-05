@@ -1,0 +1,735 @@
+$date
+  Sat Dec  5 17:25:38 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module excess3_to_bcd_tb $end
+$var reg 4 ! ex3[3:0] $end
+$var reg 4 " bcd_beh[3:0] $end
+$var reg 4 # bcd_str[3:0] $end
+$var reg 4 $ bcd_df[3:0] $end
+$scope module uut_beh $end
+$var reg 4 % ex3[3:0] $end
+$var reg 4 & bcd[3:0] $end
+$upscope $end
+$scope module uut_str $end
+$var reg 4 ' ex3[3:0] $end
+$var reg 4 ( bcd[3:0] $end
+$var reg 4 ) diff[3:0] $end
+$var reg 5 * c[4:0] $end
+$var reg 1 + invalid $end
+$scope module gen_sub(0) $end
+$scope module fa_i $end
+$var reg 1 , a $end
+$var reg 1 - b $end
+$var reg 1 . cin $end
+$var reg 1 / sum $end
+$var reg 1 0 cout $end
+$upscope $end
+$upscope $end
+$scope module gen_sub(1) $end
+$scope module fa_i $end
+$var reg 1 1 a $end
+$var reg 1 2 b $end
+$var reg 1 3 cin $end
+$var reg 1 4 sum $end
+$var reg 1 5 cout $end
+$upscope $end
+$upscope $end
+$scope module gen_sub(2) $end
+$scope module fa_i $end
+$var reg 1 6 a $end
+$var reg 1 7 b $end
+$var reg 1 8 cin $end
+$var reg 1 9 sum $end
+$var reg 1 : cout $end
+$upscope $end
+$upscope $end
+$scope module gen_sub(3) $end
+$scope module fa_i $end
+$var reg 1 ; a $end
+$var reg 1 < b $end
+$var reg 1 = cin $end
+$var reg 1 > sum $end
+$var reg 1 ? cout $end
+$upscope $end
+$upscope $end
+$scope module inv_det $end
+$var reg 4 @ ex3[3:0] $end
+$var reg 1 A invalid $end
+$upscope $end
+$scope module gen_mux(0) $end
+$scope module mux_i $end
+$var reg 1 B i0 $end
+$var reg 1 C i1 $end
+$var reg 1 D sel $end
+$var reg 1 E y $end
+$upscope $end
+$upscope $end
+$scope module gen_mux(1) $end
+$scope module mux_i $end
+$var reg 1 F i0 $end
+$var reg 1 G i1 $end
+$var reg 1 H sel $end
+$var reg 1 I y $end
+$upscope $end
+$upscope $end
+$scope module gen_mux(2) $end
+$scope module mux_i $end
+$var reg 1 J i0 $end
+$var reg 1 K i1 $end
+$var reg 1 L sel $end
+$var reg 1 M y $end
+$upscope $end
+$upscope $end
+$scope module gen_mux(3) $end
+$scope module mux_i $end
+$var reg 1 N i0 $end
+$var reg 1 O i1 $end
+$var reg 1 P sel $end
+$var reg 1 Q y $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module uut_df $end
+$var reg 4 R ex3[3:0] $end
+$var reg 4 S bcd[3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b0000 !
+b1111 "
+b1111 #
+b1111 $
+b0000 %
+b1111 &
+b0000 '
+b1111 (
+b1101 )
+b00000 *
+1+
+0,
+1-
+0.
+1/
+00
+01
+02
+03
+04
+05
+06
+17
+08
+19
+0:
+0;
+1<
+0=
+1>
+0?
+b0000 @
+1A
+1B
+1C
+1D
+1E
+0F
+1G
+1H
+1I
+1J
+1K
+1L
+1M
+1N
+1O
+1P
+1Q
+b0000 R
+b1111 S
+#10000000
+b0011 !
+b0000 "
+b0000 #
+b0000 $
+b0011 %
+b0000 &
+b0011 '
+b0000 (
+b0000 )
+b11110 *
+0+
+1,
+0/
+10
+11
+13
+04
+15
+18
+09
+1:
+1=
+0>
+1?
+b0011 @
+0A
+0B
+0D
+0E
+0F
+0H
+0I
+0J
+0L
+0M
+0N
+0P
+0Q
+b0011 R
+b0000 S
+#20000000
+b1000 !
+b0101 "
+b0101 #
+b0101 $
+b1000 %
+b0101 &
+b1000 '
+b0101 (
+b0101 )
+b10000 *
+0,
+1/
+00
+01
+03
+04
+05
+08
+19
+0:
+1;
+0=
+0>
+b1000 @
+1B
+1E
+0F
+0I
+1J
+1M
+0N
+0Q
+b1000 R
+b0101 S
+#30000000
+b1100 !
+b1001 "
+b1001 #
+b1001 $
+b1100 %
+b1001 &
+b1100 '
+b1001 (
+b1001 )
+b11000 *
+16
+09
+1:
+1=
+1>
+b1100 @
+0J
+0M
+1N
+1Q
+b1100 R
+b1001 S
+#40000000
+b1111 !
+b1111 "
+b1111 #
+b1111 $
+b1111 %
+b1111 &
+b1111 '
+b1111 (
+b1100 )
+b11110 *
+1+
+1,
+0/
+10
+11
+13
+04
+15
+18
+19
+b1111 @
+1A
+0B
+1D
+0F
+1H
+1I
+1J
+1L
+1M
+1P
+b1111 R
+b1111 S
+#50000000
+b0000 !
+b0000 %
+b0000 '
+b1101 )
+b00000 *
+0,
+1/
+00
+01
+03
+04
+05
+06
+08
+19
+0:
+0;
+0=
+1>
+0?
+b0000 @
+1B
+0F
+1J
+1N
+b0000 R
+#60000000
+b0001 !
+b0001 %
+b0001 '
+b1110 )
+b00010 *
+1,
+0/
+10
+13
+14
+b0001 @
+0B
+1F
+b0001 R
+#70000000
+b0010 !
+b0010 %
+b0010 '
+b1111 )
+b00000 *
+0,
+1/
+00
+11
+03
+14
+05
+08
+19
+0:
+0=
+1>
+0?
+b0010 @
+1B
+1F
+1J
+1N
+b0010 R
+#80000000
+b0011 !
+b0000 "
+b0000 #
+b0000 $
+b0011 %
+b0000 &
+b0011 '
+b0000 (
+b0000 )
+b11110 *
+0+
+1,
+0/
+10
+13
+04
+15
+18
+09
+1:
+1=
+0>
+1?
+b0011 @
+0A
+0B
+0D
+0E
+0F
+0H
+0I
+0J
+0L
+0M
+0N
+0P
+0Q
+b0011 R
+b0000 S
+#90000000
+b0100 !
+b0001 "
+b0001 #
+b0001 $
+b0100 %
+b0001 &
+b0100 '
+b0001 (
+b0001 )
+b11000 *
+0,
+1/
+00
+01
+03
+04
+05
+16
+08
+09
+b0100 @
+1B
+1E
+0F
+0I
+0J
+0M
+b0100 R
+b0001 S
+#100000000
+b0101 !
+b0010 "
+b0010 #
+b0010 $
+b0101 %
+b0010 &
+b0101 '
+b0010 (
+b0010 )
+b11010 *
+1,
+0/
+10
+13
+14
+b0101 @
+0B
+0E
+1F
+1I
+b0101 R
+b0010 S
+#110000000
+b0110 !
+b0011 "
+b0011 #
+b0011 $
+b0110 %
+b0011 &
+b0110 '
+b0011 (
+b0011 )
+b11000 *
+0,
+1/
+00
+11
+03
+14
+05
+08
+09
+b0110 @
+1B
+1E
+1F
+1I
+0J
+0M
+b0110 R
+b0011 S
+#120000000
+b0111 !
+b0100 "
+b0100 #
+b0100 $
+b0111 %
+b0100 &
+b0111 '
+b0100 (
+b0100 )
+b11110 *
+1,
+0/
+10
+13
+04
+15
+18
+19
+b0111 @
+0B
+0E
+0F
+0I
+1J
+1M
+b0111 R
+b0100 S
+#130000000
+b1000 !
+b0101 "
+b0101 #
+b0101 $
+b1000 %
+b0101 &
+b1000 '
+b0101 (
+b0101 )
+b10000 *
+0,
+1/
+00
+01
+03
+04
+05
+06
+08
+19
+0:
+1;
+0=
+0>
+b1000 @
+1B
+1E
+0F
+0I
+1J
+1M
+0N
+0Q
+b1000 R
+b0101 S
+#140000000
+b1001 !
+b0110 "
+b0110 #
+b0110 $
+b1001 %
+b0110 &
+b1001 '
+b0110 (
+b0110 )
+b10010 *
+1,
+0/
+10
+13
+14
+b1001 @
+0B
+0E
+1F
+1I
+b1001 R
+b0110 S
+#150000000
+b1010 !
+b0111 "
+b0111 #
+b0111 $
+b1010 %
+b0111 &
+b1010 '
+b0111 (
+b0111 )
+b10000 *
+0,
+1/
+00
+11
+03
+14
+05
+08
+19
+0:
+0=
+0>
+b1010 @
+1B
+1E
+1F
+1I
+1J
+1M
+0N
+0Q
+b1010 R
+b0111 S
+#160000000
+b1011 !
+b1000 "
+b1000 #
+b1000 $
+b1011 %
+b1000 &
+b1011 '
+b1000 (
+b1000 )
+b11110 *
+1,
+0/
+10
+13
+04
+15
+18
+09
+1:
+1=
+1>
+b1011 @
+0B
+0E
+0F
+0I
+0J
+0M
+1N
+1Q
+b1011 R
+b1000 S
+#170000000
+b1100 !
+b1001 "
+b1001 #
+b1001 $
+b1100 %
+b1001 &
+b1100 '
+b1001 (
+b1001 )
+b11000 *
+0,
+1/
+00
+01
+03
+04
+05
+16
+08
+09
+b1100 @
+1B
+1E
+0F
+0I
+0J
+0M
+b1100 R
+b1001 S
+#180000000
+b1101 !
+b1111 "
+b1111 #
+b1111 $
+b1101 %
+b1111 &
+b1101 '
+b1111 (
+b1010 )
+b11010 *
+1+
+1,
+0/
+10
+13
+14
+b1101 @
+1A
+0B
+1D
+1F
+1H
+1I
+1L
+1M
+1P
+b1101 R
+b1111 S
+#190000000
+b1110 !
+b1110 %
+b1110 '
+b1011 )
+b11000 *
+0,
+1/
+00
+11
+03
+14
+05
+08
+09
+b1110 @
+1B
+1F
+0J
+b1110 R
+#200000000
+b1111 !
+b1111 %
+b1111 '
+b1100 )
+b11110 *
+1,
+0/
+10
+13
+04
+15
+18
+19
+b1111 @
+0B
+0F
+1J
+b1111 R

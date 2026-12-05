@@ -1,0 +1,19 @@
+v 4
+file . "cla_adder_4bit_tb.vhd" "ff8f93f38d4b64544cd0b97b550bfc1dca7e2c15" "20261205071515.644":
+  entity cla_adder_4bit_tb at 1( 0) + 0 on 23;
+  architecture behavioral of cla_adder_4bit_tb at 8( 122) + 0 on 24;
+file . "cla_adder_4bit_struct.vhd" "1ca7ca845740c483227a520fa0cd45be76953b70" "20261205071515.644":
+  entity cla_pg_gen at 1( 0) + 0 on 15;
+  architecture dataflow of cla_pg_gen at 13( 207) + 0 on 16;
+  entity cla_lookahead_unit at 19( 303) + 0 on 17;
+  architecture dataflow of cla_lookahead_unit at 31( 591) + 0 on 18;
+  entity cla_xor2 at 40( 1019) + 0 on 19;
+  architecture dataflow of cla_xor2 at 47( 1148) + 0 on 20;
+  entity cla_adder_4bit_struct at 52( 1224) + 0 on 21;
+  architecture structural of cla_adder_4bit_struct at 65( 1552) + 0 on 22;
+file . "cla_adder_4bit_behav.vhd" "6c99dc4d434ec4cc0db1a37dad99d8797abfd720" "20261205071515.643":
+  entity cla_adder_4bit_behav at 1( 0) + 0 on 13;
+  architecture behavioral of cla_adder_4bit_behav at 15( 352) + 0 on 14;
+file . "cla_adder_4bit.vhd" "b92c28f1257bff35357d16a0427daff346bd64aa" "20261205071515.642":
+  entity cla_adder_4bit at 1( 0) + 0 on 11;
+  architecture dataflow of cla_adder_4bit at 14( 314) + 0 on 12;

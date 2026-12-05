@@ -1,0 +1,19 @@
+v 4
+file . "excess3_to_bcd_dataflow.vhd" "bdf635d06a9d591e12b15a0d982e2b9315d8b584" "20261205115538.525":
+  entity excess3_to_bcd_dataflow at 2( 87) + 0 on 25;
+  architecture dataflow of excess3_to_bcd_dataflow at 13( 334) + 0 on 26;
+file . "excess3_to_bcd.vhd" "b8d246c014c9f25a33a88510c85371dd47e935da" "20261205115538.525":
+  entity excess3_to_bcd at 2( 76) + 0 on 23;
+  architecture behavioral of excess3_to_bcd at 13( 305) + 0 on 24;
+file . "excess3_to_bcd_struct.vhd" "fd9445fe59ce85a22ca4ef95ffeda1497e8f2b00" "20261205115538.527":
+  entity ex3_fa at 2( 51) + 0 on 27;
+  architecture dataflow of ex3_fa at 15( 292) + 0 on 28;
+  entity ex3_inv_detect at 21( 430) + 0 on 29;
+  architecture dataflow of ex3_inv_detect at 31( 622) + 0 on 30;
+  entity ex3_mux2 at 38( 879) + 0 on 31;
+  architecture dataflow of ex3_mux2 at 50( 1090) + 0 on 32;
+  entity excess3_to_bcd_struct at 55( 1184) + 0 on 33;
+  architecture structural of excess3_to_bcd_struct at 65( 1401) + 0 on 34;
+file . "excess3_to_bcd_tb.vhd" "debcc12edab9ee977f3f6ea34f9efd407513ab3d" "20261205115538.529":
+  entity excess3_to_bcd_tb at 1( 0) + 0 on 35;
+  architecture behavioral of excess3_to_bcd_tb at 8( 122) + 0 on 36;

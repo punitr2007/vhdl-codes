@@ -1,0 +1,28 @@
+v 4
+file . "sr_latch_dataflow.vhd" "bd47e3480a100e6cb729e5e96f789302e9e76759" "20261205115538.810":
+  entity sr_latch_dataflow at 1( 0) + 0 on 41;
+  architecture dataflow of sr_latch_dataflow at 14( 268) + 0 on 42;
+file . "d_latch_dataflow.vhd" "bb5eac4c6a5fe3d99c07b1cfcfee6a242376b311" "20261205115538.805":
+  entity d_latch_dataflow at 1( 0) + 0 on 29;
+  architecture dataflow of d_latch_dataflow at 13( 235) + 0 on 30;
+file . "d_latch.vhd" "be6de7c32c1850f5272b3d70313f90a00ffd18ec" "20261205115538.804":
+  entity d_latch at 1( 0) + 0 on 27;
+  architecture behavioral of d_latch at 13( 217) + 0 on 28;
+file . "d_latch_struct.vhd" "1b746718b69b77f0e2f22cf3e459281a09b697e7" "20261205115538.807":
+  entity dl_not1 at 2( 62) + 0 on 31;
+  architecture dataflow of dl_not1 at 12( 209) + 0 on 32;
+  entity dl_nand2 at 17( 282) + 0 on 33;
+  architecture dataflow of dl_nand2 at 28( 458) + 0 on 34;
+  entity d_latch_struct at 33( 535) + 0 on 35;
+  architecture structural of d_latch_struct at 45( 766) + 0 on 36;
+file . "latches_tb.vhd" "d3c4639685f26628d8e3136e33492c7dbc9b35a1" "20261205115538.808":
+  entity latches_tb at 1( 0) + 0 on 37;
+  architecture behavioral of latches_tb at 7( 82) + 0 on 38;
+file . "sr_latch.vhd" "fd7621c075505a744180333fc78aa3a39091ec01" "20261205115538.809":
+  entity sr_latch at 1( 0) + 0 on 39;
+  architecture behavioral of sr_latch at 14( 250) + 0 on 40;
+file . "sr_latch_struct.vhd" "a665cadbe22d2010a3b88ee367426b27413ca7d5" "20261205115538.811":
+  entity srl_nand2 at 2( 65) + 0 on 43;
+  architecture dataflow of srl_nand2 at 13( 243) + 0 on 44;
+  entity sr_latch_struct at 18( 321) + 0 on 45;
+  architecture structural of sr_latch_struct at 31( 585) + 0 on 46;

@@ -1,0 +1,21 @@
+v 4
+file . "jk_flipflop_dataflow.vhd" "76a26bc2c0c14a7bd348c3daf8698fbcebcd4393" "20261205115444.327":
+  entity jk_flipflop_dataflow at 2( 55) + 0 on 27;
+  architecture dataflow of jk_flipflop_dataflow at 16( 360) + 0 on 28;
+file . "jk_flipflop.vhd" "62ec4d2800be0189891bc253b725b151d65adf9c" "20261205115444.326":
+  entity jk_flipflop at 2( 35) + 0 on 25;
+  architecture behavioral of jk_flipflop at 16( 322) + 0 on 26;
+file . "jk_flipflop_struct.vhd" "7d71259a976714e754c5a4a14ab2e64f32b6dfb1" "20261205115444.329":
+  entity jk_dff at 2( 57) + 0 on 29;
+  architecture behavioral of jk_dff at 15( 303) + 0 on 30;
+  entity jk_inv at 30( 627) + 0 on 31;
+  architecture dataflow of jk_inv at 37( 749) + 0 on 32;
+  entity jk_and2 at 42( 821) + 0 on 33;
+  architecture dataflow of jk_and2 at 49( 948) + 0 on 34;
+  entity jk_or2 at 54( 1023) + 0 on 35;
+  architecture dataflow of jk_or2 at 61( 1148) + 0 on 36;
+  entity jk_flipflop_struct at 66( 1221) + 0 on 37;
+  architecture structural of jk_flipflop_struct at 80( 1522) + 0 on 38;
+file . "jk_flipflop_tb.vhd" "a9ac628d8ea79a241f77749a712854d15a8f7c56" "20261205115444.330":
+  entity jk_flipflop_tb at 1( 0) + 0 on 39;
+  architecture behavioral of jk_flipflop_tb at 7( 90) + 0 on 40;

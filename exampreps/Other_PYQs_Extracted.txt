@@ -1,0 +1,355 @@
+================================================================================
+DIGITAL CIRCUITS AND SYSTEMS — EXTRACTED END-SEMESTER PYQs
+(All papers in End_Semester\ EXCEPT End_Semester\EAEPC305\, which are already in Questions.md)
+================================================================================
+
+Note on Duplicates & Variants:
+- Exact duplicate files and cross-branch variants (ECECC08/EIECC08/ICECC08/EEECC08/ECECC305/VTECC305)
+  have been consolidated cleanly below, with any branch-specific differences noted.
+- 2024_End_Semester_EAEPC08_Digital_Circuits_and_Systems.pdf and EAEPC305_2024.pdf match the 2024
+  paper already covered in Questions.md, so they are omitted here.
+
+
+================================================================================
+1. END-SEMESTER EXAMINATION, JULY 2026
+   Course Code: ECECC08 / ECECC305 / ICECC305 / VTECC305
+   Course Title: Digital Logic Systems (2nd Semester B.Tech.)
+   Max. Marks: 50 | Time: 3:00 Hrs.
+   (Files: 2026_End_Semester_ECECC08_ECECC305_ICECC305_VTECC305_Digital_Circuits_and_Systems.pdf,
+           ECECC08_ECECC305_ICECC305_VTECC305_copy1.pdf, copy2.pdf)
+================================================================================
+
+Q1 (Attempt any 2 parts — 5 Marks each, CO1):
+  1(a):
+    (i)  Perform the following using 2's complement arithmetic:
+         101101110_2 - 110011011_2
+    (ii) Simplify using Boolean algebra:
+         F = (A + B')(A + C)(A' + B + C')
+  1(b):
+    (i)  Minimize F(A, B, C, D) = Sigma_m(0, 2, 5, 7, 8, 10, 13, 15) + d(1, 9) using K-map.
+    (ii) Implement the minimized expression using NAND and NOR logic gates.
+  1(c):
+    (i)  Represent -91 in 8-bit Sign-Magnitude, 1's Complement, and 2's Complement forms.
+    (ii) Add (+53) and (-91) using 8-bit 2's complement arithmetic and determine whether overflow occurs.
+
+Q2 (Attempt any 2 parts — 5 Marks each, CO2):
+  2(a): Implement F(A, B, C) = Sigma_m(1, 2, 5, 7) using a 3-to-8 decoder and an 8:1 Multiplexer.
+  2(b): Design a 4-bit Magnitude Comparator and derive expressions for A > B, A = B, and A < B.
+  2(c):
+    (i)  A decimal-to-BCD encoder receives D8 = 1. Find the BCD output.
+    (ii) For the input sequence D2, D4, D6, D9, determine the corresponding BCD outputs.
+
+Q3 (Attempt any 2 parts — 5 Marks each, CO3):
+  3(a): Design a JK Flip-Flop using a D Flip-Flop by deriving the required input equation using a Karnaugh map, and draw the corresponding logic circuit.
+  3(b): Explain the Master-Slave JK Flip-Flop and discuss how it eliminates race-around.
+  3(c): Design a synchronous counter that follows the sequence 0 -> 1 -> 3 -> 7 -> 0 using D flip-flops. Derive the input equations using Karnaugh maps and implement the circuit.
+
+Q4 (Attempt any 2 parts — 5 Marks each, CO4):
+  4(a): Write a Verilog HDL code to implement a 1-to-8 demultiplexer using behavioural modelling. Explain its functionality.
+  4(b): Write a Verilog HDL code to implement a 4-bit magnitude comparator and explain its functionality.
+  4(c): Write a Verilog HDL code to implement a 4-bit ripple carry adder using structural modeling. Explain its operation.
+
+Q5 (Attempt any 2 parts — 5 Marks each, CO5):
+  5(a): Discuss the performance parameters of a digital logic family, including fan-in, fan-out, propagation delay, noise margin, and power dissipation.
+  5(b): Explain the operation and characteristics of the TTL logic family. Discuss its advantages and limitations.
+  5(c): Explain the working principle of a Successive Approximation Register (SAR) ADC with the help of a block diagram.
+
+
+================================================================================
+2. END-SEMESTER EXAMINATION, NOV.-DEC. 2025
+   Course Code: ECECC305 / EIECC305 / ICECC305 / VTECC305 (50 Marks, 5m/part)
+                ECECC08 / EIECC08 / ICECC08 (Backlog/Old Scheme, 40 Marks, 4m/part)
+   Course Title: Digital Circuits and Systems (3rd Semester B.Tech.)
+   (Files: 2025_End_Semester_ECECC305_EIECC305_VTECC305_Digital_Circuits_and_Systems.jpeg,
+           2025_End_Semester_ECECC08_EIECC08_ICECC08_Digital_Circuits_and_Systems.pdf,
+           ECECC08-EIECC08-ICECC08.pdf, ECECC305-EIECC305-ICECC305-VTECC305.pdf)
+================================================================================
+
+Q1 (Attempt any 2 parts, CO1):
+  1(a): [4+1 = 5m / 3+1 = 4m]
+    (i)  Obtain the minimized expression for a combinational circuit for BCD to 2421 code conversion.
+    (ii) Implement it using NOR gates only.
+  1(b): [3+2 = 5m / 3+1 = 4m]
+    (i)  Write the truth table for Gray-to-BCD code conversion.
+    (ii) Design the corresponding circuit using 4x1 multiplexers and basic logic gates.
+  1(c): [5m / 4m]
+    Design a combinational logic circuit that detects the presence of any of the six illegal code groups in the 84(-2)(-1) code (used for the binary representation of digits 0 to 9) and provides a logic '1' output when any illegal code is detected. Implement the circuit using a decoder.
+
+Q2 (Attempt any 2 parts, CO2):
+  2(a): [2.5+2.5 = 5m / 2+2 = 4m]
+    Solve the following expression using K-map:
+    F(A, B, C, D, E) = Sigma_m(1, 3, 4, 7, 8, 9, 12, 15, 17, 19, 23, 24, 25, 28)
+    d(A, B, C, D, E) = Sigma_m(0, 2, 6, 10, 13, 29, 30)
+    (i)  SOP form
+    (ii) POS form
+  2(b): [5m / 4m]
+    Design a combinational circuit to compare the magnitudes of two 2-bit numbers. Implement the designed magnitude comparator using a PROM of suitable size.
+  2(c): [5m / 4m]
+    Design a BCD Adder using 4-bit parallel adders. Explain its working with necessary logic diagrams.
+
+Q3 (Attempt any 2 parts, CO3):
+  3(a): [5m / 4m]
+    Using positive edge-triggered JK flip-flops, design a synchronous Mod-5 counter whose counting sequence is as follows:
+    110 -> 101 -> 001 -> 111 -> 011 -> 110
+  3(b): [5m / 4m]
+    Design a 4-bit register, incorporating 4 multiplexers and 4 positive edge-triggered D flip-flops, having the behavior specified by the table below:
+      S0 | S1 | Register Operation
+      0  | 0  | Circular shift right
+      0  | 1  | Hold
+      1  | 0  | Synchronous reset
+      1  | 1  | Complement content
+  3(c): [5m / 4m]
+    Using negative edge-triggered S-R flip-flops, design a sequential circuit for the State Diagram given:
+      States: 00, 01, 10, 11 (Mealy transitions labeled input/output):
+      - 00 --(0/1)--> 00 (self-loop)
+      - 00 --(1/0)--> 01 (Wait: verify arrow direction: 01 -> 00 on 1/0? Diagram transitions:
+        00 -> 00 (0/1), 00 -> 11 (1/0), 01 -> 00 (1/0), 01 -> 01 (0/0), 01 -> 10 (0/0),
+        10 -> 11 (1/1), 11 -> 01 (1/0), 11 -> 10 (0/0))
+
+Q4 (Attempt any 2 parts, CO4):
+  4(a): [5m / 4m]
+    Draw the gate-level implementation of 3x8 decoder using basic gates and write the Verilog (in 305) / VHDL (in 08) code for its implementation using structural modeling.
+  4(b): [5m / 4m]
+    Write a Verilog (in 305) / VHDL (in 08) module for a 3-bit asynchronous up-counter with asynchronous reset using behavioral modelling. Do mention the possible comments explaining the logic used alongside the code for better understanding of the implementation.
+  4(c): [5m / 4m]
+    Draw the state diagram and circuit of 3-bit Johnson counter. Also write the Verilog (in 305) / VHDL (in 08) code for the counter.
+
+Q5 (Attempt any 2 parts, CO5):
+  5(a): [5m / 4m]
+    Explain the working of a R-2R ladder DAC with circuit diagram and derive the output voltage expression for the circuit.
+  5(b): [3+2 = 5m / 2+2 = 4m]
+    (i)  Draw the MOSFET-based circuit implementing the Boolean expression:
+         Y = (A + B + C')' (bar over A + B + C') using the CMOS logic circuit family, and explain its functioning.
+    (ii) Explain the following terms related to logic families: Propagation Delay, Noise Margin, Power Dissipation, and Fan-out.
+  5(c): [5m / 4m]
+    Implement the circuit defined by following equations: F1 = Sigma(0, 1, 3, 5) and F2 = Sigma(3, 5, 7) using a PLA with 3 inputs and minimum product terms. Draw the PLA table and the circuit diagram.
+
+
+================================================================================
+3. END-SEMESTER EXAMINATION, NOV.-DEC. 2024
+   Course Code: ECECC08 / EIECC08 (40 Marks, 4m/part)
+                ECECC305 / EIECC305 / ICECC305 (50 Marks, 5m/part)
+                EEECC08 / ICECC08 (50 Marks, 5m/part)
+   Course Title: Digital Circuits and Systems (3rd Semester B.Tech.)
+   (Files: 2024_End_Semester_ECECC08_EIECC08_Digital_Circuits_and_Systems.pdf,
+           2024_End_Semester_ECECC305_EIECC305_ICECC305_Digital_Circuits_and_Systems.pdf,
+           2024_End_Semester_EEECC08_ICECC08_Digital_Circuits_and_Systems.pdf)
+================================================================================
+
+Q1 (Attempt any 2 parts, CO1):
+  1(a): Design a combinational logic circuit that detects the presence of any of the six illegal code groups in the Excess-3 code by providing a logic-1 output. Implement it by using NOR gates only.
+  1(b): Design a circuit that multiplies two numbers of two bits each and implement using NAND gates only.
+  1(c): Design a circuit that generates the 2's complement of the 4-bit number and implement using gates.
+
+Q2 (Attempt any 2 parts, CO2):
+  2(a): Using the Quine-McCluskey (Tabulation) method, minimize the function given below having don't-care terms:
+        f(w, x, y, z) = Sigma_m(1, 3, 9, 11, 12, 13) + d(2, 10, 14, 15)
+  2(b): Design a circuit that converts BCD code to 2421 code and implement it by using a suitable size Decoder and OR/NOR gates.
+  2(c): Implement the following functions using a cost-efficient PLA assuming both true and complementary form are available at the output. Draw PLA table:
+        F1(A, B, C, D) = Sigma_m(0, 1, 2, 3, 6, 7)
+        F2(A, B, C, D) = Sigma_m(0, 1, 2, 3, 8, 9)
+        F3(A, B, C, D) = Sigma_m(0, 1, 6, 7, 14, 15)
+
+Q3 (Attempt any 2 parts, CO3):
+  3(a): Using a positive edge-triggered JK Flip-Flop, design a synchronous Mod-5 counter whose counting sequence is:
+        110 -> 101 -> 111 -> 001 -> 011 -> 110
+  3(b): Convert the positive edge-triggered T flip-flop into positive edge-triggered S-R flip-flop.
+  3(c): Differentiate between Ring counter and Johnson counter. Give their applications.
+
+Q4 (Attempt any 2 parts, CO4):
+  [Note: ECECC08/EIECC08 & EEECC08/ICECC08 ask VHDL; ECECC305/EIECC305/ICECC305 ask Verilog]
+  4(a): Write VHDL / Verilog code for the circuit that adds two numbers of 4 bit each.
+  4(b): Write a VHDL / Verilog code for a 4-bit UP counter, having clear and preset inputs, and implemented using positive edge-triggered J-K flip-flop.
+  4(c): Write a VHDL / Verilog code to implement 3x8 Decoder.
+
+Q5 (Attempt any 2 parts, CO5 / CO1):
+  5(a): Draw and explain in detail the NAND and NOR gates fabricated using CMOS logic family.
+  5(b):
+    - (In ECECC08 / EEECC08): Explain in detail ROM and PLA.
+    - (In ECECC305): Explain with the help of the diagram the R-2R ladder Digital to Analog Converter.
+  5(c): What is meant by PLD? Draw and explain the basic architecture of CPLD and FPGA.
+
+
+================================================================================
+4. END-SEMESTER EXAMINATION, APRIL-MAY 2024
+   Course Code: INECC01
+   Course Title: Digital Circuits & Systems (2nd Semester Backlog)
+   Max. Marks: 40 | Time: 3:00 Hrs.
+   (File: 2024_End_Semester_INECC01_Digital_Circuits_and_Systems.pdf)
+================================================================================
+
+Q1 (Attempt any 2 parts — 4 Marks each, CO1):
+  1(a): Express F = xy + xz in a product of maxterms form.
+  1(b): Minimize the following expression using K-Map and realize with NOR gates only:
+        F(A, B, C, D) = Sigma_m(1, 2, 3, 10, 11, 13, 14, 15) + d(0, 12)
+  1(c): Represent -15 in signed binary form, 1's complement and 2's complement form. Use 8-bit representation.
+
+Q2 (Attempt any 2 parts — 4 Marks each, CO2):
+  2(a): Derive the logic expression for a 2-bit magnitude comparator.
+  2(b): With a neat design procedure, explain the implementation of 4x1 multiplexer with gate-level diagram.
+  2(c): Write a VHDL code for full adder in behavioural style modelling.
+
+Q3 (Attempt any 2 parts — 4 Marks each, CO3):
+  3(a): Explain the following parameters:
+        (i) Fan out  (ii) Propagation delay  (iii) Noise margin  (iv) Figure of Merit.
+  3(b): Draw the circuit diagram for a 2-input NAND gate in (i) TTL logic family (ii) CMOS logic family.
+  3(c): Implement F = AB + CD using CMOS logic family.
+
+Q4 (Attempt any 2 parts — 4 Marks each, CO4):
+  4(a): Derive the characteristic equation for a JK flip-flop.
+  4(b): Differentiate between synchronous and asynchronous counters.
+  4(c): Draw logic diagram and explain the operation of various shift registers viz. SISO, SIPO, PIPO.
+
+Q5 (Attempt any 2 parts — 4 Marks each, CO5):
+  5(a): Design a 110 Mealy sequence detector using D flip-flops.
+  5(b): Differentiate between FPGAs and CPLDs.
+  5(c): Write short note on testing and testability of digital logic circuits.
+
+
+================================================================================
+5. END-SEMESTER EXAMINATION, NOVEMBER 2023
+   Course Code: ECECC08 / EIECC08 (40 Marks, 4m/part)
+                ICECC08 / EEECC08 (50 Marks, 5m/part)
+   Course Title: Digital Circuits and Systems (3rd Semester B.Tech.)
+   (Files: 2023_End_Semester_ECECC08_EIECC08_Digital_Circuits_and_Systems.pdf,
+           2023_End_Semester_EEECC08_ICECC08_Digital_Circuits_and_Systems.pdf,
+           ECECC08_EIECC08_2023.pdf)
+================================================================================
+
+Q1 (Attempt any TWO parts):
+  1(a): Design a combinational logic circuit that detects the presence of any of the six illegal code groups in the 2421 code by providing a logic-1 output. Implement it by using NOR gates only.
+  1(b): Explain the following parameters:
+        (i) Figure of merit  (ii) Fan-in  (iii) Power supply requirements  (iv) Noise Margin
+  1(c): Draw the circuit diagram for a CMOS circuit that realizes the Boolean expression:
+        f(w, x, y, z) = [(w + x) y' + y' z']
+
+Q2 (Attempt any TWO parts):
+  2(a): Using the Quine-McCluskey (Tabulation) method, minimize the function given below having don't-care terms:
+        f(w, x, y, z) = Sigma_m(1, 5, 6, 12, 13, 14) + d(0, 2, 4)
+  2(b): Design a multiplier circuit which multiplies two numbers of 2 bit each. Implement it by using a suitable size decoder and OR/NOR gates.
+  2(c): Implement the function using MUX of size 4x1, and external gates:
+        F(a, b, c, d) = a*b' + a*c*d + b*c' + d
+
+Q3 (Attempt any TWO parts):
+  3(a): Design a register, incorporating four multiplexers and four positive edge-triggered D flip-flops, having the behavior specified by Table 1:
+        Select Lines S1 | S2 | Register operation
+        0               | 0  | Hold
+        0               | 1  | Synchronous preset
+        1               | 0  | Complement contents
+        1               | 1  | Parallel input
+  3(b): Using a positive edge-triggered J-K flip-flop, design a synchronous Mod-5 counter whose counting sequence is:
+        001 -> 000 -> 011 -> 111 -> 100 -> 001
+  3(c): Write short notes on Mealy and Moore sequential models.
+
+Q4 (Attempt any TWO parts, CO4):
+  4(a): Write VHDL code for the circuit that compares two numbers of 4 bit each.
+  4(b): Write a VHDL code for a 4-bit UP/DOWN counter having clear and preset inputs.
+  4(c): Write a VHDL code to implement 4x1 MUX using (i) behavioral and (ii) dataflow modeling.
+
+Q5 (Attempt any TWO parts, CO5):
+  5(a): Design an adder that adds two numbers of two bit each and implement it by using PLA having both true and complemented outputs. Use the PLA of minimal number of product terms and draw the PLA table.
+  5(b): Explain in brief ALU.
+  5(c): Write a VHDL code for PWM Generator with Variable Duty Cycle.
+
+
+================================================================================
+6. B.E. END-SEMESTER EXAMINATION, NOV. 2019
+   Course Code: ITC07 | Course Title: Digital Circuits & Systems (3rd Semester IT)
+   Max. Marks: 40 | Time: 3:00 Hrs.
+   (File: 2019_End_Semester_EAEPC305_Digital_Circuits_and_Systems.pdf)
+================================================================================
+
+Note: Attempt all questions. All questions carry equal marks (5 Marks each).
+
+Q1: Design a 1-digit LCD display that displays the decimal equivalent of Excess-3 codes. (5m)
+Q2: Write short notes on the following: (5m)
+    (a) SRAM and DRAM memory
+    (b) ECL and CMOS technology
+Q3: Design NAND gate implementation of the following in its reduced form: (5m)
+    F = A'B'D + C'DB + A'BD + AC'D + ABCD
+    Also, represent it into the standard POS.
+Q4: Design a 4-bit universal shift register with the following function table: (5m)
+    S1 | S0 | Function
+    0  | 0  | No Change
+    0  | 1  | Right Shift
+    1  | 0  | Left Shift
+    1  | 1  | Parallel Load
+Q5: Design a MOD-13 synchronous UP counter with synchronous reset using D flip-flops. (5m)
+Q6: Design a sequence detector for the sequence 0101 and implement its hardware equivalent by using T flip-flops. (5m)
+Q7: Implement the following function using an 8x1 multiplexer: (5m)
+    F = Sigma_m(2, 3, 4, 5, 6, 8, 10, 12, 15)
+Q8: Explain the functioning of dual slope ADC converter. (5m)
+
+
+================================================================================
+7. B.E. END-SEMESTER EXAMINATION, NOV. 2018
+   Course Code: ITC07 | Course Title: Digital Circuits and Systems (3rd Semester IT)
+   Max. Marks: 40 | Time: 3:00 Hrs.
+   (File: 2018_End_Semester_EAEPC305_Digital_Circuits_and_Systems.pdf)
+================================================================================
+
+Note: Attempt ANY EIGHT questions. All questions carry equal marks (5 Marks each).
+
+Q1: Identify the prime and essential prime implicants for the following function and simplify it using Quine-McCluskey (Tabulation method): (5m)
+    S = f(A, B, C, D, E) = Pi_M(5, 7, 8, 21, 23, 26, 30) * D(10, 14, 24, 28)
+Q2: Design a combinational circuit to find the 9's complement of a BCD number and implement the circuit using 8x1 Mux. (5m)
+Q3:
+  (a) An 8x1 mux has inputs A, B, and C connected to the selection inputs S2, S1 and S0 respectively. The data inputs I0 to I7 are as follows: (3m)
+      (i)  I0 = I4 = D; I1 = I2 = I6 = 0; I3 = I5 = 1 and I7 = D'
+      (ii) I0 = I6 = 1; I3 = I7 = 1; I1 = I2 = D; I4 = I5 = D'
+      Determine the Boolean function that the multiplexer implements.
+  (b) Implement 8x1 Mux with two 4x1 multiplexers. Use external gates if necessary. (2m)
+Q4:
+  (a) Draw the circuit of a positive edge-triggered J-K flip-flop and explain its operation with the help of truth table. How is the race-around condition eliminated? (3m)
+  (b) Convert J-K flip-flop to S-R flip-flop. (2m)
+Q5:
+  (a) With the help of suitable neat diagram explain the functioning of a TTL gate with totem pole output configuration. How is propagation delay reduced by this configuration? (3m)
+  (b) Explain the following parameters: (2m)
+      (i) Propagation Delay  (ii) Noise Margin  (iii) Fan-out  (iv) Power dissipation
+Q6: Design a register, incorporating 4 multiplexers and 4 positive edge-triggered D flip-flops, having the behavior specified by Table-2: (5m)
+    S0 | S1 | Register Operation
+    0  | 0  | Circular shift right
+    0  | 1  | Hold
+    1  | 0  | Synchronous Reset
+    1  | 1  | Complement Content
+Q7: Using a positive edge-triggered AB flip-flop (characteristic table given below), design a synchronous Mod-5 counter whose counting sequence is:
+    110 -> 101 -> 001 -> 111 -> 011 -> 110
+    Design the circuit so that whenever it goes to an invalid state it comes back to state 111. (5m)
+Q8: Explain with the help of diagram the dual slope A/D Converter. Also convert 6.2 V into 4-bit binary data and mention the time taken to convert it, if time period of a clock pulse is 5 ns. (3+2 = 5m)
+Q9: Draw an ASM chart, state diagram and state table for the circuit shown in Fig. 1. Also show its implementation using T-FF and Mux. (3+2 = 5m)
+Q10:
+  (a) Describe the principle of Astable multivibrator implemented using gates. (3m)
+  (b) Explain the basic static RAM cell and dynamic RAM cell. (2m)
+
+
+================================================================================
+8. MID-SEMESTER EXAMINATION, SEP. 2025 (Found inside End_Semester folder)
+   Course Code: ECECC08 / EIECC08 / ICECC08 (15 Marks, 1.5+1.5 per Q)
+                ECECC305 / EIECC305 / ICECC305 / VTECC305 (20 Marks, 2+2 per Q)
+   Course Title: Digital Circuits and Systems (3rd Semester B.Tech.)
+   (Files: ECECC08_EIECC08_ICECC08.pdf, ECECC305_EIECC305_ICECC305_VTECC305.pdf)
+================================================================================
+
+Note: Attempt all questions.
+
+Q1:
+  (a) If (10W1Z)_2 x (15)_10 = (Y01011001)_2 then find the value of W, Y and Z.
+  (b) Solve the following function using K-map and provide the answer in POS form:
+      F = Sigma_m(0, 1, 3, 4, 6, 8, 9, 10) + d(5, 7, 12, 13, 14, 15).
+Q2:
+  (a) Write the complete table to simplify the function F(w, x, y, z) = Sigma(0, 1, 2, 8, 10, 11, 14, 15) using the tabulation method / Quine-McCluskey Method.
+  (b) Draw its prime implicant chart and give the simplified expression of F.
+Q3:
+  (a) Write the truth table for all the outputs of a combinational circuit that generates 1's complement of BCD code.
+  (b) In the circuit given below (two cascaded 4-to-1 MUXes), find the expression for X:
+      - First 4-to-1 MUX (select S1=A, S0=B): I0=0, I1=1, I2=1, I3=0 -> output Y
+      - Second 4-to-1 MUX (select S1=Y, S0=C): I0=0, I1=1, I2=1, I3=0 -> output X
+Q4:
+  (a) Give the simplified expressions for all the possible outputs related to a circuit that performs the addition cum subtraction function given by the expression:
+      f = x + y - z, where x, y, and z are three single-bit inputs.
+  (b) Design the following function using a complemented 3x8 decoder and basic gates. Realize it using minimum hardware:
+      f = Sigma(0, 1, 4, 5, 6)
+Q5:
+  Convert a negative edge-triggered D flip-flop into negative edge-triggered JK flip-flop:
+  (a) Write the required table for the conversion.
+  (b) Find the required expressions and draw the complete circuit.

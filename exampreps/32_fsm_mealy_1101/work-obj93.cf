@@ -1,0 +1,17 @@
+v 4
+file . "fsm_mealy_1101_dataflow.vhd" "64cb70e5413c7802e36d1b11540cd72232f04b96" "20261205115448.202":
+  entity fsm_mealy_1101_dataflow at 2( 56) + 0 on 23;
+  architecture dataflow of fsm_mealy_1101_dataflow at 14( 305) + 0 on 24;
+file . "fsm_mealy_1101.vhd" "f0c7676a0bbd63ae45475f136242cf95f605f73b" "20261205115448.201":
+  entity fsm_mealy_1101 at 2( 56) + 0 on 21;
+  architecture behavioral of fsm_mealy_1101 at 14( 287) + 0 on 22;
+file . "fsm_mealy_1101_struct.vhd" "566f5f24a234c548f2829a4a37ff3352966d8d84" "20261205115448.203":
+  entity dff_mealy at 2( 78) + 0 on 25;
+  architecture behavioral of dff_mealy at 14( 299) + 0 on 26;
+  entity mealy_1101_logic at 26( 537) + 0 on 27;
+  architecture dataflow of mealy_1101_logic at 36( 718) + 0 on 28;
+  entity fsm_mealy_1101_struct at 43( 962) + 0 on 29;
+  architecture structural of fsm_mealy_1101_struct at 55( 1207) + 0 on 30;
+file . "fsm_mealy_1101_tb.vhd" "67e3430ff74746747dda5ab0cac531f4c3a528fa" "20261205115448.204":
+  entity fsm_mealy_1101_tb at 1( 0) + 0 on 31;
+  architecture behavioral of fsm_mealy_1101_tb at 7( 96) + 0 on 32;

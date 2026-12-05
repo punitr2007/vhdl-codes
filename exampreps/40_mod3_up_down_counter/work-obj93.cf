@@ -1,0 +1,17 @@
+v 4
+file . "mod3_up_down_counter_dataflow.vhd" "392df92d5c62614607643be21efc74c1c9f96aa4" "20261205115504.799":
+  entity mod3_up_down_counter_dataflow at 3( 130) + 0 on 23;
+  architecture dataflow of mod3_up_down_counter_dataflow at 15( 434) + 0 on 24;
+file . "mod3_up_down_counter.vhd" "7abf6c056192fcf0bd1de2386b991a4f3c83ea49" "20261205115504.798":
+  entity mod3_up_down_counter at 3( 126) + 0 on 21;
+  architecture behavioral of mod3_up_down_counter at 16( 438) + 0 on 22;
+file . "mod3_up_down_counter_struct.vhd" "4f28ccd64239b4e4ddcf2fd6c8fefe6298b55ed0" "20261205115504.801":
+  entity dff_mod3 at 2( 59) + 0 on 25;
+  architecture behavioral of dff_mod3 at 14( 278) + 0 on 26;
+  entity mod3_next_state at 26( 515) + 0 on 27;
+  architecture dataflow of mod3_next_state at 36( 696) + 0 on 28;
+  entity mod3_up_down_counter_struct at 42( 913) + 0 on 29;
+  architecture structural of mod3_up_down_counter_struct at 54( 1189) + 0 on 30;
+file . "mod3_up_down_counter_tb.vhd" "8f5bd655cc030a19d311634ea4d2e7693a4b3247" "20261205115504.802":
+  entity mod3_up_down_counter_tb at 1( 0) + 0 on 31;
+  architecture behavioral of mod3_up_down_counter_tb at 7( 108) + 0 on 32;

@@ -1,0 +1,15 @@
+v 4
+file . "adder_subtractor_4bit_dataflow.vhd" "af668e64fc19fca6097e7f0b090803b8eaba1d42" "20261205115503.693":
+  entity adder_subtractor_4bit_dataflow at 2( 99) + 0 on 25;
+  architecture dataflow of adder_subtractor_4bit_dataflow at 15( 474) + 0 on 26;
+file . "adder_subtractor_4bit.vhd" "bdd88aea98901ee25404d0466b543d345deb9bdf" "20261205115503.689":
+  entity fa_unit at 2( 79) + 0 on 19;
+  architecture dataflow of fa_unit at 12( 242) + 0 on 20;
+  entity adder_subtractor_4bit at 18( 381) + 0 on 21;
+  architecture structural of adder_subtractor_4bit at 31( 738) + 0 on 22;
+file . "adder_subtractor_4bit_behav.vhd" "5c4d58c8585bb0c4b35442f62251e3516de0c837" "20261205115503.692":
+  entity adder_subtractor_4bit_behav at 2( 57) + 0 on 23;
+  architecture behavioral of adder_subtractor_4bit_behav at 16( 452) + 0 on 24;
+file . "adder_subtractor_4bit_tb.vhd" "9a5132f3d5d427c5a930a9e10f28e3b4575343c5" "20261205115503.695":
+  entity adder_subtractor_4bit_tb at 1( 0) + 0 on 27;
+  architecture behavioral of adder_subtractor_4bit_tb at 7( 110) + 0 on 28;

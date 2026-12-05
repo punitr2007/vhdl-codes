@@ -1,0 +1,23 @@
+v 4
+file . "mod10_counter_dataflow.vhd" "a5c5b81381850d400b1a1efc54acc0d2666d7279" "20261205115447.246":
+  entity mod10_counter_dataflow at 2( 36) + 0 on 29;
+  architecture dataflow of mod10_counter_dataflow at 14( 297) + 0 on 30;
+file . "mod10_counter.vhd" "309c981343023121b495807117c37561b4fdea1c" "20261205115447.245":
+  entity mod10_counter at 2( 36) + 0 on 27;
+  architecture behavioral of mod10_counter at 14( 279) + 0 on 28;
+file . "mod10_counter_struct.vhd" "c98e6a5db5e1428d51b250220373273728774519" "20261205115447.249":
+  entity m10_not1 at 2( 87) + 0 on 31;
+  architecture dataflow of m10_not1 at 9( 213) + 0 on 32;
+  entity m10_and2 at 14( 287) + 0 on 33;
+  architecture dataflow of m10_and2 at 21( 416) + 0 on 34;
+  entity m10_or2 at 26( 492) + 0 on 35;
+  architecture dataflow of m10_or2 at 33( 619) + 0 on 36;
+  entity m10_xor2 at 38( 693) + 0 on 37;
+  architecture dataflow of m10_xor2 at 45( 822) + 0 on 38;
+  entity m10_dff at 50( 898) + 0 on 39;
+  architecture behavioral of m10_dff at 62( 1115) + 0 on 40;
+  entity mod10_counter_struct at 76( 1412) + 0 on 41;
+  architecture structural of mod10_counter_struct at 87( 1643) + 0 on 42;
+file . "mod10_counter_tb.vhd" "33700c1eff056621a7896d87230eedbcea15e41d" "20261205115447.250":
+  entity mod10_counter_tb at 1( 0) + 0 on 43;
+  architecture behavioral of mod10_counter_tb at 8( 120) + 0 on 44;

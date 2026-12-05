@@ -1,0 +1,17 @@
+v 4
+file . "serial_adder_dataflow.vhd" "7f5c68961bbd7cc6c53f6b2d26a7d15865814c5c" "20261205115505.122":
+  entity serial_adder_dataflow at 3( 93) + 0 on 23;
+  architecture dataflow of serial_adder_dataflow at 17( 400) + 0 on 24;
+file . "serial_adder.vhd" "796cea81f64eebb7b75d2f42c01ffbe7ead21749" "20261205115505.121":
+  entity serial_adder at 3( 162) + 0 on 21;
+  architecture behavioral of serial_adder at 17( 451) + 0 on 22;
+file . "serial_adder_struct.vhd" "50b1ee30344c6637cd192c176b84d2c5d40f6b93" "20261205115505.124":
+  entity fa_serial at 2( 70) + 0 on 25;
+  architecture dataflow of fa_serial at 12( 237) + 0 on 26;
+  entity dff_serial at 18( 378) + 0 on 27;
+  architecture behavioral of dff_serial at 28( 555) + 0 on 28;
+  entity serial_adder_struct at 40( 794) + 0 on 29;
+  architecture structural of serial_adder_struct at 54( 1097) + 0 on 30;
+file . "serial_adder_tb.vhd" "29d862ec633bad06d543fe5813878ad621714c34" "20261205115505.125":
+  entity serial_adder_tb at 1( 0) + 0 on 31;
+  architecture behavioral of serial_adder_tb at 7( 92) + 0 on 32;

@@ -1,0 +1,28 @@
+v 4
+file . "universal_shift_reg_4bit_dataflow.vhd" "7a94d4a6dfdc38496ad9bd4e9b4690c9365fd483" "20261205115504.234":
+  entity universal_shift_reg_4bit_dataflow at 3( 152) + 0 on 39;
+  architecture dataflow of universal_shift_reg_4bit_dataflow at 18( 571) + 0 on 40;
+file . "pipo_4bit_dataflow.vhd" "5d2b9acaca65998204b58b135293e1c39bb9fa55" "20261205115504.229":
+  entity pipo_4bit_dataflow at 2( 70) + 0 on 29;
+  architecture dataflow of pipo_4bit_dataflow at 14( 347) + 0 on 30;
+file . "pipo_4bit.vhd" "8ee3a16c2624206146e45a18ad2bd1fd58c8ddf6" "20261205115504.229":
+  entity pipo_4bit at 2( 50) + 0 on 27;
+  architecture behavioral of pipo_4bit at 14( 309) + 0 on 28;
+file . "pipo_4bit_struct.vhd" "41287d90c5f1059eabaef8b334fd5c5bb02d6432" "20261205115504.231":
+  entity dff_pipo at 2( 72) + 0 on 31;
+  architecture behavioral of dff_pipo at 14( 291) + 0 on 32;
+  entity pipo_4bit_struct at 26( 528) + 0 on 33;
+  architecture structural of pipo_4bit_struct at 38( 801) + 0 on 34;
+file . "pipo_universal_tb.vhd" "f27fff040bd11b0aadd5e690f76be0c5807a0d85" "20261205115504.232":
+  entity pipo_universal_tb at 1( 0) + 0 on 35;
+  architecture behavioral of pipo_universal_tb at 7( 96) + 0 on 36;
+file . "universal_shift_reg_4bit.vhd" "1d3483f3888017f5d82bd1f8cd0653a7f2039e8a" "20261205115504.233":
+  entity universal_shift_reg_4bit at 3( 132) + 0 on 37;
+  architecture behavioral of universal_shift_reg_4bit at 18( 533) + 0 on 38;
+file . "universal_shift_reg_4bit_struct.vhd" "ccf6799ece144d665bd91adae3d9dd78f40948d8" "20261205115504.235":
+  entity mux4to1_usr at 2( 56) + 0 on 41;
+  architecture dataflow of mux4to1_usr at 13( 296) + 0 on 42;
+  entity dff_usr at 22( 487) + 0 on 43;
+  architecture behavioral of dff_usr at 34( 704) + 0 on 44;
+  entity universal_shift_reg_4bit_struct at 46( 940) + 0 on 45;
+  architecture structural of universal_shift_reg_4bit_struct at 61( 1355) + 0 on 46;

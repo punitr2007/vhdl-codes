@@ -1,0 +1,21 @@
+v 4
+file . "sync_up_down_counter_dataflow.vhd" "96eae14c652736ac06fd0d26d149b3db7f98885d" "20261205115446.518":
+  entity sync_up_down_counter_dataflow at 1( 0) + 0 on 27;
+  architecture dataflow of sync_up_down_counter_dataflow at 14( 330) + 0 on 28;
+file . "sync_up_down_counter.vhd" "5537f7fa32b5deb1d74bf61419a4a98e1bd8c4b7" "20261205115446.517":
+  entity sync_up_down_counter at 1( 0) + 0 on 25;
+  architecture behavioral of sync_up_down_counter at 14( 312) + 0 on 26;
+file . "sync_up_down_counter_struct.vhd" "8d3da9af474c05105a406885cf8b4d1bcc14bb64" "20261205115446.520":
+  entity sud_not1 at 2( 88) + 0 on 29;
+  architecture dataflow of sud_not1 at 9( 214) + 0 on 30;
+  entity sud_and2 at 14( 288) + 0 on 31;
+  architecture dataflow of sud_and2 at 21( 417) + 0 on 32;
+  entity sud_or2 at 26( 493) + 0 on 33;
+  architecture dataflow of sud_or2 at 33( 620) + 0 on 34;
+  entity sud_tff at 38( 694) + 0 on 35;
+  architecture behavioral of sud_tff at 50( 911) + 0 on 36;
+  entity sync_up_down_counter_struct at 66( 1270) + 0 on 37;
+  architecture structural of sync_up_down_counter_struct at 78( 1570) + 0 on 38;
+file . "sync_up_down_counter_tb.vhd" "260d401fe66addf8017a08f891dcfdcb8e1430e5" "20261205115446.521":
+  entity sync_up_down_counter_tb at 1( 0) + 0 on 39;
+  architecture behavioral of sync_up_down_counter_tb at 7( 108) + 0 on 40;

@@ -1,0 +1,17 @@
+v 4
+file . "parity_gen_checker_4bit_tb.vhd" "237e896dfd836ec37dcf0331b39cb98024418cb8" "20261205071518.924":
+  entity parity_gen_checker_4bit_tb at 1( 0) + 0 on 21;
+  architecture behavioral of parity_gen_checker_4bit_tb at 7( 114) + 0 on 22;
+file . "parity_gen_checker_4bit_struct.vhd" "5df9f5365ab6ae9ec59e82456ea4c101dd2e5cc6" "20261205071518.923":
+  entity xor2_parity at 2( 67) + 0 on 15;
+  architecture dataflow of xor2_parity at 13( 249) + 0 on 16;
+  entity inv_parity at 18( 328) + 0 on 17;
+  architecture dataflow of inv_parity at 28( 481) + 0 on 18;
+  entity parity_gen_checker_4bit_struct at 33( 557) + 0 on 19;
+  architecture structural of parity_gen_checker_4bit_struct at 46( 875) + 0 on 20;
+file . "parity_gen_checker_4bit_behav.vhd" "0a74fa4e380c640b661002ef06403a17a6f67695" "20261205071518.923":
+  entity parity_gen_checker_4bit_behav at 2( 67) + 0 on 13;
+  architecture behavioral of parity_gen_checker_4bit_behav at 15( 383) + 0 on 14;
+file . "parity_gen_checker_4bit.vhd" "c5f98e3fc46fc5e2ccbeeea3806bc1c8e4829332" "20261205071518.923":
+  entity parity_gen_checker_4bit at 2( 63) + 0 on 11;
+  architecture dataflow of parity_gen_checker_4bit at 15( 516) + 0 on 12;

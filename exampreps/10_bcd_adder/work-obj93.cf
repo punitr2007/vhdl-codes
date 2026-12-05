@@ -1,0 +1,21 @@
+v 4
+file . "bcd_adder_dataflow.vhd" "d088eb9bfd8fc395b111b7d6c219bbd63e62a63c" "20261205115444.642":
+  entity bcd_adder_dataflow at 2( 33) + 0 on 27;
+  architecture dataflow of bcd_adder_dataflow at 16( 381) + 0 on 28;
+file . "bcd_adder.vhd" "550ab2d0825e88e451849dd23acfc862fd541f5f" "20261205115444.641":
+  entity bcd_adder at 1( 0) + 0 on 25;
+  architecture behavioral of bcd_adder at 15( 330) + 0 on 26;
+file . "bcd_adder_struct.vhd" "bba019cc448d736d6666f908d0d66363a9a11b56" "20261205115444.645":
+  entity bcd_fa at 1( 0) + 0 on 29;
+  architecture dataflow of bcd_fa at 14( 241) + 0 on 30;
+  entity bcd_rca4 at 20( 379) + 0 on 31;
+  architecture structural of bcd_rca4 at 33( 681) + 0 on 32;
+  entity bcd_and2 at 46( 1261) + 0 on 33;
+  architecture dataflow of bcd_and2 at 53( 1390) + 0 on 34;
+  entity bcd_or3 at 58( 1466) + 0 on 35;
+  architecture dataflow of bcd_or3 at 65( 1596) + 0 on 36;
+  entity bcd_adder_struct at 70( 1675) + 0 on 37;
+  architecture structural of bcd_adder_struct at 83( 1993) + 0 on 38;
+file . "bcd_adder_tb.vhd" "8aa74bf9db95f88aac4e7b5e8355e59f6aa5bc9a" "20261205115444.646":
+  entity bcd_adder_tb at 1( 0) + 0 on 39;
+  architecture behavioral of bcd_adder_tb at 8( 112) + 0 on 40;

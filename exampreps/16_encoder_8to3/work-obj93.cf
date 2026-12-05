@@ -1,0 +1,15 @@
+v 4
+file . "encoder_8to3_dataflow.vhd" "c3c2a99cdd4a2ebd6717375b948263419e46cd72" "20261205115537.583":
+  entity encoder_8to3_dataflow at 1( 0) + 0 on 21;
+  architecture dataflow of encoder_8to3_dataflow at 11( 213) + 0 on 22;
+file . "encoder_8to3.vhd" "c9ea3d6e7df3d49b2528875387180ae99bf2d0a8" "20261205115537.583":
+  entity encoder_8to3 at 1( 0) + 0 on 19;
+  architecture behavioral of encoder_8to3 at 11( 195) + 0 on 20;
+file . "encoder_8to3_struct.vhd" "4b24f27c1bd43198e9310af0fe4ca3f64d2cb159" "20261205115537.585":
+  entity or4_gate at 1( 0) + 0 on 23;
+  architecture dataflow of or4_gate at 8( 135) + 0 on 24;
+  entity encoder_8to3_struct at 13( 220) + 0 on 25;
+  architecture structural of encoder_8to3_struct at 23( 429) + 0 on 26;
+file . "encoder_8to3_tb.vhd" "421d94407d5096a25c360e43d2cad0d8de3d1190" "20261205115537.588":
+  entity encoder_8to3_tb at 1( 0) + 0 on 27;
+  architecture behavioral of encoder_8to3_tb at 8( 118) + 0 on 28;

@@ -1,0 +1,17 @@
+v 4
+file . "full_adder_tb.vhd" "cae2f5c7c34016483c845a9844a1b278b1c4c1ee" "20261205071515.188":
+  entity full_adder_tb at 1( 0) + 0 on 21;
+  architecture behavioral of full_adder_tb at 8( 114) + 0 on 22;
+file . "full_adder_struct.vhd" "153e3f924864ca44e88c88e8835078b9208ae151" "20261205071515.187":
+  entity fa_half_adder at 1( 0) + 0 on 15;
+  architecture dataflow of fa_half_adder at 13( 229) + 0 on 16;
+  entity fa_or2 at 19( 336) + 0 on 17;
+  architecture dataflow of fa_or2 at 26( 461) + 0 on 18;
+  entity full_adder_struct at 31( 534) + 0 on 19;
+  architecture structural of full_adder_struct at 44( 797) + 0 on 20;
+file . "full_adder_behav.vhd" "3c6887548c1941ae89576287bbafecb135d5a7bc" "20261205071515.187":
+  entity full_adder_behav at 1( 0) + 0 on 13;
+  architecture behavioral of full_adder_behav at 15( 287) + 0 on 14;
+file . "full_adder.vhd" "99d5b16cea4406ff92742a0a81929218a2466ee0" "20261205071515.186":
+  entity full_adder at 1( 0) + 0 on 11;
+  architecture dataflow of full_adder at 14( 249) + 0 on 12;

@@ -1,0 +1,17 @@
+v 4
+file . "bidir_shift_reg_dataflow.vhd" "1df9d16c12c7728592ec197fae0727ef45c63038" "20261205115446.011":
+  entity bidir_shift_reg_dataflow at 2( 86) + 0 on 23;
+  architecture dataflow of bidir_shift_reg_dataflow at 15( 387) + 0 on 24;
+file . "bidir_shift_reg.vhd" "dbf65ccf312c1de9218a1feac5006a75980ae4bb" "20261205115446.010":
+  entity bidir_shift_reg at 2( 86) + 0 on 21;
+  architecture behavioral of bidir_shift_reg at 15( 369) + 0 on 22;
+file . "bidir_shift_reg_struct.vhd" "981eae5f07c6d3b8813e5bc8fdb8b687760f816c" "20261205115446.013":
+  entity bidir_mux2 at 2( 90) + 0 on 25;
+  architecture dataflow of bidir_mux2 at 14( 305) + 0 on 26;
+  entity bidir_dff at 19( 401) + 0 on 27;
+  architecture behavioral of bidir_dff at 31( 622) + 0 on 28;
+  entity bidir_shift_reg_struct at 45( 921) + 0 on 29;
+  architecture structural of bidir_shift_reg_struct at 58( 1218) + 0 on 30;
+file . "bidir_shift_reg_tb.vhd" "a106e63fbe5e90ed43c31f86a006666fa19637eb" "20261205115446.014":
+  entity bidir_shift_reg_tb at 1( 0) + 0 on 31;
+  architecture behavioral of bidir_shift_reg_tb at 7( 98) + 0 on 32;

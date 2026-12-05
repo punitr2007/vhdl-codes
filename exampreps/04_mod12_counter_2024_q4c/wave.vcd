@@ -1,0 +1,976 @@
+$date
+  Sat Dec  5 17:24:43 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module mod12_counter_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$var reg 4 # q_behav[3:0] $end
+$var reg 4 $ q_struct[3:0] $end
+$var reg 4 % q_df[3:0] $end
+$var reg 1 & stop_clk $end
+$scope module uut_behav $end
+$var reg 1 ' clk $end
+$var reg 1 ( reset $end
+$var reg 4 ) q[3:0] $end
+$var reg 4 * count[3:0] $end
+$upscope $end
+$scope module uut_struct $end
+$var reg 1 + clk $end
+$var reg 1 , reset $end
+$var reg 4 - q[3:0] $end
+$var reg 4 . q_int[3:0] $end
+$var reg 4 / d_int[3:0] $end
+$var reg 4 0 inc[3:0] $end
+$var reg 1 1 c1 $end
+$var reg 1 2 c2 $end
+$var reg 1 3 nq2 $end
+$var reg 1 4 tc_a $end
+$var reg 1 5 tc_b $end
+$var reg 1 6 tc $end
+$var reg 1 7 n_tc $end
+$scope module inv_q2 $end
+$var reg 1 8 a $end
+$var reg 1 9 y $end
+$upscope $end
+$scope module and_ta $end
+$var reg 1 : a $end
+$var reg 1 ; b $end
+$var reg 1 < y $end
+$upscope $end
+$scope module and_tb $end
+$var reg 1 = a $end
+$var reg 1 > b $end
+$var reg 1 ? y $end
+$upscope $end
+$scope module and_tc $end
+$var reg 1 @ a $end
+$var reg 1 A b $end
+$var reg 1 B y $end
+$upscope $end
+$scope module inv_tc $end
+$var reg 1 C a $end
+$var reg 1 D y $end
+$upscope $end
+$scope module inv_0 $end
+$var reg 1 E a $end
+$var reg 1 F y $end
+$upscope $end
+$scope module xor_1 $end
+$var reg 1 G a $end
+$var reg 1 H b $end
+$var reg 1 I y $end
+$upscope $end
+$scope module and_c1 $end
+$var reg 1 J a $end
+$var reg 1 K b $end
+$var reg 1 L y $end
+$upscope $end
+$scope module xor_2 $end
+$var reg 1 M a $end
+$var reg 1 N b $end
+$var reg 1 O y $end
+$upscope $end
+$scope module and_c2 $end
+$var reg 1 P a $end
+$var reg 1 Q b $end
+$var reg 1 R y $end
+$upscope $end
+$scope module xor_3 $end
+$var reg 1 S a $end
+$var reg 1 T b $end
+$var reg 1 U y $end
+$upscope $end
+$scope module and_d0 $end
+$var reg 1 V a $end
+$var reg 1 W b $end
+$var reg 1 X y $end
+$upscope $end
+$scope module and_d1 $end
+$var reg 1 Y a $end
+$var reg 1 Z b $end
+$var reg 1 [ y $end
+$upscope $end
+$scope module and_d2 $end
+$var reg 1 \ a $end
+$var reg 1 ] b $end
+$var reg 1 ^ y $end
+$upscope $end
+$scope module and_d3 $end
+$var reg 1 _ a $end
+$var reg 1 ` b $end
+$var reg 1 a y $end
+$upscope $end
+$scope module ff0 $end
+$var reg 1 b d $end
+$var reg 1 c clk $end
+$var reg 1 d reset $end
+$var reg 1 e q $end
+$var reg 1 f q_reg $end
+$upscope $end
+$scope module ff1 $end
+$var reg 1 g d $end
+$var reg 1 h clk $end
+$var reg 1 i reset $end
+$var reg 1 j q $end
+$var reg 1 k q_reg $end
+$upscope $end
+$scope module ff2 $end
+$var reg 1 l d $end
+$var reg 1 m clk $end
+$var reg 1 n reset $end
+$var reg 1 o q $end
+$var reg 1 p q_reg $end
+$upscope $end
+$scope module ff3 $end
+$var reg 1 q d $end
+$var reg 1 r clk $end
+$var reg 1 s reset $end
+$var reg 1 t q $end
+$var reg 1 u q_reg $end
+$upscope $end
+$upscope $end
+$scope module uut_dataflow $end
+$var reg 1 v clk $end
+$var reg 1 w reset $end
+$var reg 4 x q[3:0] $end
+$var reg 4 y count[3:0] $end
+$var reg 4 z next_count[3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+1"
+b0000 #
+b0000 $
+b0000 %
+0&
+0'
+1(
+b0000 )
+b0000 *
+0+
+1,
+b0000 -
+b0000 .
+b0001 /
+b0001 0
+01
+02
+13
+04
+05
+06
+17
+08
+19
+0:
+1;
+0<
+0=
+0>
+0?
+0@
+0A
+0B
+0C
+1D
+0E
+1F
+0G
+0H
+0I
+0J
+0K
+0L
+0M
+0N
+0O
+0P
+0Q
+0R
+0S
+0T
+0U
+1V
+1W
+1X
+0Y
+1Z
+0[
+0\
+1]
+0^
+0_
+1`
+0a
+1b
+0c
+1d
+0e
+0f
+0g
+0h
+1i
+0j
+0k
+0l
+0m
+1n
+0o
+0p
+0q
+0r
+1s
+0t
+0u
+0v
+1w
+b0000 x
+b0000 y
+b0001 z
+#5000000
+1!
+1'
+1+
+1c
+1h
+1m
+1r
+1v
+#10000000
+0!
+0"
+0'
+0(
+0+
+0,
+0c
+0d
+0h
+0i
+0m
+0n
+0r
+0s
+0v
+0w
+#15000000
+1!
+b0001 #
+b0001 $
+b0001 %
+1'
+b0001 )
+b0001 *
+1+
+b0001 -
+b0001 .
+b0010 /
+b0010 0
+1>
+1E
+0F
+1H
+1I
+1K
+0V
+0X
+1Y
+1[
+0b
+1c
+1e
+1f
+1g
+1h
+1m
+1r
+1v
+b0001 x
+b0001 y
+b0010 z
+#20000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#25000000
+1!
+b0010 #
+b0010 $
+b0010 %
+1'
+b0010 )
+b0010 *
+1+
+b0010 -
+b0010 .
+b0011 /
+b0011 0
+1=
+0>
+0E
+1F
+1G
+0H
+1J
+0K
+1V
+1X
+1b
+1c
+0e
+0f
+1h
+1j
+1k
+1m
+1r
+1v
+b0010 x
+b0010 y
+b0011 z
+#30000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#35000000
+1!
+b0011 #
+b0011 $
+b0011 %
+1'
+b0011 )
+b0011 *
+1+
+b0011 -
+b0011 .
+b0100 /
+b0100 0
+11
+15
+1>
+1?
+1A
+1E
+0F
+1H
+0I
+1K
+1L
+1N
+1O
+1Q
+0V
+0X
+0Y
+0[
+1\
+1^
+0b
+1c
+1e
+1f
+0g
+1h
+1l
+1m
+1r
+1v
+b0011 x
+b0011 y
+b0100 z
+#40000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#45000000
+1!
+b0100 #
+b0100 $
+b0100 %
+1'
+b0100 )
+b0100 *
+1+
+b0100 -
+b0100 .
+b0101 /
+b0101 0
+01
+02
+03
+05
+18
+09
+0;
+0=
+0>
+0?
+0A
+0E
+1F
+0G
+0H
+0J
+0K
+0L
+1M
+0N
+1O
+1P
+0Q
+0R
+0T
+0U
+1V
+1X
+1\
+1^
+0_
+0a
+1b
+1c
+0e
+0f
+1h
+0j
+0k
+1l
+1m
+1o
+1p
+0q
+1r
+1v
+b0100 x
+b0100 y
+b0101 z
+#50000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#55000000
+1!
+b0101 #
+b0101 $
+b0101 %
+1'
+b0101 )
+b0101 *
+1+
+b0101 -
+b0101 .
+b0110 /
+b0110 0
+1>
+1E
+0F
+1H
+1I
+1K
+0V
+0X
+1Y
+1[
+0b
+1c
+1e
+1f
+1g
+1h
+1m
+1r
+1v
+b0101 x
+b0101 y
+b0110 z
+#60000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#65000000
+1!
+b0110 #
+b0110 $
+b0110 %
+1'
+b0110 )
+b0110 *
+1+
+b0110 -
+b0110 .
+b0111 /
+b0111 0
+1=
+0>
+0E
+1F
+1G
+0H
+1J
+0K
+1V
+1X
+1b
+1c
+0e
+0f
+1h
+1j
+1k
+1m
+1r
+1v
+b0110 x
+b0110 y
+b0111 z
+#70000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#75000000
+1!
+b0111 #
+b0111 $
+b0111 %
+1'
+b0111 )
+b0111 *
+1+
+b0111 -
+b0111 .
+b1000 /
+b1000 0
+11
+12
+15
+1>
+1?
+1A
+1E
+0F
+1H
+0I
+1K
+1L
+1N
+0O
+1Q
+1R
+1T
+1U
+0V
+0X
+0Y
+0[
+0\
+0^
+1_
+1a
+0b
+1c
+1e
+1f
+0g
+1h
+0l
+1m
+1q
+1r
+1v
+b0111 x
+b0111 y
+b1000 z
+#80000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#85000000
+1!
+b1000 #
+b1000 $
+b1000 %
+1'
+b1000 )
+b1000 *
+1+
+b1000 -
+b1000 .
+b1001 /
+b1001 0
+01
+02
+13
+14
+05
+08
+19
+1:
+1;
+1<
+0=
+0>
+0?
+1@
+0A
+0E
+1F
+0G
+0H
+0J
+0K
+0L
+0M
+0N
+0O
+0P
+0Q
+0R
+1S
+0T
+1U
+1V
+1X
+0\
+0^
+1_
+1a
+1b
+1c
+0e
+0f
+1h
+0j
+0k
+0l
+1m
+0o
+0p
+1q
+1r
+1t
+1u
+1v
+b1000 x
+b1000 y
+b1001 z
+#90000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#95000000
+1!
+b1001 #
+b1001 $
+b1001 %
+1'
+b1001 )
+b1001 *
+1+
+b1001 -
+b1001 .
+b1010 /
+b1010 0
+1>
+1E
+0F
+1H
+1I
+1K
+0V
+0X
+1Y
+1[
+0b
+1c
+1e
+1f
+1g
+1h
+1m
+1r
+1v
+b1001 x
+b1001 y
+b1010 z
+#100000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#105000000
+1!
+b1010 #
+b1010 $
+b1010 %
+1'
+b1010 )
+b1010 *
+1+
+b1010 -
+b1010 .
+b1011 /
+b1011 0
+1=
+0>
+0E
+1F
+1G
+0H
+1J
+0K
+1V
+1X
+1b
+1c
+0e
+0f
+1h
+1j
+1k
+1m
+1r
+1v
+b1010 x
+b1010 y
+b1011 z
+#110000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#115000000
+1!
+b1011 #
+b1011 $
+b1011 %
+1'
+b1011 )
+b1011 *
+1+
+b1011 -
+b1011 .
+b0000 /
+b1100 0
+11
+15
+16
+07
+1>
+1?
+1A
+1B
+1C
+0D
+1E
+0F
+1H
+0I
+1K
+1L
+1N
+1O
+1Q
+0V
+0W
+0X
+0Y
+0Z
+0[
+1\
+0]
+0^
+0`
+0a
+0b
+1c
+1e
+1f
+0g
+1h
+0l
+1m
+0q
+1r
+1v
+b1011 x
+b1011 y
+b0000 z
+#120000000
+0!
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#125000000
+1!
+b0000 #
+b0000 $
+b0000 %
+1'
+b0000 )
+b0000 *
+1+
+b0000 -
+b0000 .
+b0001 /
+b0001 0
+01
+04
+05
+06
+17
+0:
+0<
+0=
+0>
+0?
+0@
+0A
+0B
+0C
+1D
+0E
+1F
+0G
+0H
+0J
+0K
+0L
+0N
+0O
+0Q
+0S
+0U
+1V
+1W
+1X
+1Z
+0\
+1]
+0_
+1`
+1b
+1c
+0e
+0f
+1h
+0j
+0k
+1m
+1r
+0t
+0u
+1v
+b0000 x
+b0000 y
+b0001 z
+#130000000
+0!
+1&
+0'
+0+
+0c
+0h
+0m
+0r
+0v
+#135000000
+1!
+b0001 #
+b0001 $
+b0001 %
+1'
+b0001 )
+b0001 *
+1+
+b0001 -
+b0001 .
+b0010 /
+b0010 0
+1>
+1E
+0F
+1H
+1I
+1K
+0V
+0X
+1Y
+1[
+0b
+1c
+1e
+1f
+1g
+1h
+1m
+1r
+1v
+b0001 x
+b0001 y
+b0010 z

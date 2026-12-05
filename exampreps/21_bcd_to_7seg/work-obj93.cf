@@ -1,0 +1,23 @@
+v 4
+file . "bcd_to_7seg_dataflow.vhd" "e0bd10a49b1d304167eef988312575b782b1849f" "20261205115538.207":
+  entity bcd_to_7seg_dataflow at 2( 78) + 0 on 29;
+  architecture dataflow of bcd_to_7seg_dataflow at 12( 320) + 0 on 30;
+file . "bcd_to_7seg.vhd" "7debf6e1495987ac0dbce35aac2e80501ca07f35" "20261205115538.206":
+  entity bcd_to_7seg at 2( 67) + 0 on 27;
+  architecture behavioral of bcd_to_7seg at 12( 291) + 0 on 28;
+file . "bcd_to_7seg_struct.vhd" "feac131f23eebf8bb3bbfcfe764c8e03de5fd597" "20261205115538.209":
+  entity inv_gate at 1( 0) + 0 on 31;
+  architecture dataflow of inv_gate at 8( 126) + 0 on 32;
+  entity and4_gate at 13( 200) + 0 on 33;
+  architecture dataflow of and4_gate at 20( 337) + 0 on 34;
+  entity or4_gate at 25( 426) + 0 on 35;
+  architecture dataflow of or4_gate at 32( 561) + 0 on 36;
+  entity or8_gate at 37( 646) + 0 on 37;
+  architecture dataflow of or8_gate at 44( 801) + 0 on 38;
+  entity or2_gate at 49( 914) + 0 on 39;
+  architecture dataflow of or2_gate at 56( 1043) + 0 on 40;
+  entity bcd_to_7seg_struct at 61( 1118) + 0 on 41;
+  architecture structural of bcd_to_7seg_struct at 71( 1356) + 0 on 42;
+file . "bcd_to_7seg_tb.vhd" "6a88bc5811e62e14764a18c07bb0903423a3b30d" "20261205115538.212":
+  entity bcd_to_7seg_tb at 1( 0) + 0 on 43;
+  architecture behavioral of bcd_to_7seg_tb at 8( 116) + 0 on 44;

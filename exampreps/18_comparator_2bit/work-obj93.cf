@@ -1,0 +1,23 @@
+v 4
+file . "comparator_2bit_tb.vhd" "21a11fb0a640c49fcaafa54f878e7da9cfb1640d" "20261205071516.569":
+  entity comparator_2bit_tb at 1( 0) + 0 on 27;
+  architecture behavioral of comparator_2bit_tb at 8( 124) + 0 on 28;
+file . "comparator_2bit_struct.vhd" "e2e6a98330b6afdcc0889d6e41d297dbed9f616d" "20261205071516.569":
+  entity inv_gate at 1( 0) + 0 on 15;
+  architecture dataflow of inv_gate at 8( 126) + 0 on 16;
+  entity xnor2_gate at 13( 200) + 0 on 17;
+  architecture dataflow of xnor2_gate at 20( 333) + 0 on 18;
+  entity and2_gate at 25( 412) + 0 on 19;
+  architecture dataflow of and2_gate at 32( 543) + 0 on 20;
+  entity and3_gate at 37( 620) + 0 on 21;
+  architecture dataflow of and3_gate at 44( 754) + 0 on 22;
+  entity or2_gate at 49( 837) + 0 on 23;
+  architecture dataflow of or2_gate at 56( 966) + 0 on 24;
+  entity comparator_2bit_struct at 61( 1041) + 0 on 25;
+  architecture structural of comparator_2bit_struct at 74( 1370) + 0 on 26;
+file . "comparator_2bit_behav.vhd" "c4cd5a968f8cbb97250093096a12a9e98c3a2553" "20261205071516.568":
+  entity comparator_2bit_behav at 1( 0) + 0 on 13;
+  architecture behavioral of comparator_2bit_behav at 15( 353) + 0 on 14;
+file . "comparator_2bit.vhd" "4344a6241d33d229e1b601516d503f8825999b01" "20261205071516.567":
+  entity comparator_2bit at 2( 46) + 0 on 11;
+  architecture dataflow of comparator_2bit at 15( 361) + 0 on 12;

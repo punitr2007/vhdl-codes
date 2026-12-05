@@ -1,0 +1,17 @@
+v 4
+file . "gray_to_binary_tb.vhd" "69293b14aff342c073c843b2b4d48870798a738b" "20261205071516.830":
+  entity gray_to_binary_tb at 1( 0) + 0 on 21;
+  architecture behavioral of gray_to_binary_tb at 7( 96) + 0 on 22;
+file . "gray_to_binary_struct.vhd" "08901356646a439ab106a4366927cba08ef0f4d4" "20261205071516.830":
+  entity buf_gate at 1( 0) + 0 on 15;
+  architecture dataflow of buf_gate at 8( 126) + 0 on 16;
+  entity xor2_gate at 13( 196) + 0 on 17;
+  architecture dataflow of xor2_gate at 20( 327) + 0 on 18;
+  entity gray_to_binary_struct at 25( 404) + 0 on 19;
+  architecture structural of gray_to_binary_struct at 35( 617) + 0 on 20;
+file . "gray_to_binary_behav.vhd" "c6db426c5e40d4f3f1a03e67a472a685d9b8275d" "20261205071516.829":
+  entity gray_to_binary_behav at 1( 0) + 0 on 13;
+  architecture behavioral of gray_to_binary_behav at 11( 211) + 0 on 14;
+file . "gray_to_binary.vhd" "979a5428d8148c097e335291317e5b062731cd3c" "20261205071516.829":
+  entity gray_to_binary at 1( 0) + 0 on 11;
+  architecture dataflow of gray_to_binary at 11( 199) + 0 on 12;
